@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIDGETTY | Cyberpunk Spinners</title>
+    <!-- Google Fonts for Cyberpunk Vibe -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="scanlines"></div>
+    <header>
+        <div class="logo-container">
+            <h1 class="glitch" data-text="FIDGETTY">FIDGETTY</h1>
+        </div>
+        <nav>
+            <a href="#home">STORE</a>
+            <a href="#products">GEAR</a>
+            <a href="#benefits">TECHS</a>
+            <a href="#demo">DEMO</a>
+            <a href="#how-it-works">DOCS</a>
+            <a href="#contact">COMS</a>
+        </nav>
+        <div class="cart">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count" class="cart-count">0</span>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Landing Page (Hero Section) -->
+        <section id="home" class="hero fade-in">
+            <div class="hero-content">
+                <div class="sale-badge">70% OFF Limited Time</div>
+                <h2 class="hero-title neon-text-cyan">FUTURE SPIN</h2>
+                <p class="hero-subtitle">Next-Generation Kinetic Hardware.</p>
+                <div class="hero-cta-group">
+                    <button class="cta-button" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">SHOP NOW</button>
+                    <button class="cta-button secondary" onclick="document.getElementById('demo').scrollIntoView({behavior: 'smooth'})">WATCH DEMO</button>
+                </div>
+            </div>
+            <div class="hero-images">
+                <div class="hero-image-container primary-hero">
+                    <div class="cyber-circle"></div>
+                    <img src="Hero.png" alt="Hero Product Image" class="hero-img floating" />
+                </div>
+                <div class="hero-lifestyle">
+                    <img src="Lifestyle.jpg" alt="Lifestyle" class="lifestyle-img" />
+                    <div class="cyber-overlay"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Featured Products Section -->
+        <section id="products" class="products-section fade-in">
+            <h2 class="section-title neon-text-pink">AVAILABLE HARDWARE</h2>
+            <div class="product-grid">
+                
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="Product 1.jpg" alt="Neon Core 3-Prong" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3>Neon Core 3-Prong</h3>
+                        <div class="rating">
+                            <i class="fas fa-star neon-star"></i>
+                            <i class="fas fa-star neon-star"></i>
+                            <i class="fas fa-star neon-star"></i>
+                            <i class="fas fa-star neon-star"></i>
+                            <i class="fas fa-star-half-alt neon-star"></i>
+                        </div>
+                        <p class="price">₿ 0.00042 <span class="fiat-price">($19.99)</span></p>
+                        <button class="add-to-cart" data-id="1" data-name="Neon Core 3-Prong" data-price="19.99">QUICK ADD</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="Product 2.jpg" alt="Cyber Pulse 4-Prong" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cyber Pulse 4-Prong</h3>
+                        <div class="rating">
+                            <i class="fas fa-star neon-star"></i>
+                            <i class="fas fa-star neon-star"></i>
+                            <i class="fas fa-star neon-star"></i>
+                            <i class="fas fa-star neon-star"></i>
+                            <i class="fas fa-star neon-star"></i>
+                        </div>
+                        <p class="price">₿ 0.00052 <span class="fiat-price">($24.99)</span></p>
+                        <button class="add-to-cart" data-id="2" data-name="Cyber Pulse 4-Prong" data-price="24.99">QUICK ADD</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="Product 3.jpg" alt="Toxin Flux 3-Prong" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3>Toxin Flux 3-Prong</h3>
+                        <div class="rating">
+                            <i class="fas fa-star neon-star"></i>
+                            <i class="fas fa-star neon-star"></i>
+                            <i class="fas fa-star neon-star"></i>
+                            <i class="fas fa-star neon-star"></i>
+                            <i class="far fa-star neon-star-empty"></i>
+                        </div>
+                        <p class="price">₿ 0.00045 <span class="fiat-price">($21.99)</span></p>
+                        <button class="add-to-cart" data-id="3" data-name="Toxin Flux 3-Prong" data-price="21.99">QUICK ADD</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. Benefits Section -->
+        <section id="benefits" class="benefits-section fade-in">
+            <h2 class="section-title neon-text-cyan">SYSTEM UPGRADES</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="icon-wrapper"><i class="fas fa-brain benefit-icon"></i></div>
+                    <h3>Stress Relief</h3>
+                    <p>Subdue neural overload. Instant cortisol reduction protocol via tactile feedback.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon-wrapper"><i class="fas fa-crosshairs benefit-icon"></i></div>
+                    <h3>Focus Booster</h3>
+                    <p>Enhance cognitive targeting. Maintain peak processing speeds without lag.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon-wrapper"><i class="fas fa-cogs benefit-icon"></i></div>
+                    <h3>Premium Bearings</h3>
+                    <p>Micro-machined r188 ceramic core. Zero friction environment guaranteed.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon-wrapper"><i class="fas fa-stopwatch benefit-icon"></i></div>
+                    <h3>Long Spin Time</h3>
+                    <p>Sustained kinetic energy loop. Exceeds standard durations by 300%.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Product Demo Section -->
+        <section id="demo" class="demo-section fade-in">
+            <div class="demo-container">
+                <div class="demo-content">
+                    <h2 class="section-title neon-text-pink">KINETIC DEMO</h2>
+                    <p class="demo-desc">Witness the hyper-fast rotation and glowing motion rings active in low-light environments. Pure visual adrenaline.</p>
+                    <ul class="demo-specs">
+                        <li><i class="fas fa-check"></i> 5+ Minute Spin Time</li>
+                        <li><i class="fas fa-check"></i> Silent Operations</li>
+                        <li><i class="fas fa-check"></i> Shock Resistant</li>
+                    </ul>
+                </div>
+                <div class="video-container">
+                    <video class="demo-img" autoplay loop muted playsinline>
+                        <source src="Spinning.mp4" type="video/mp4">
+                    </video>
+                    <div class="play-button" id="play-btn"><i class="fas fa-play"></i></div>
+                    <div class="cyber-corners"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. How It Works Section -->
+        <section id="how-it-works" class="how-it-works-section fade-in">
+             <h2 class="section-title neon-text-cyan">INITIATION SEQUENCE</h2>
+             <div class="steps-container">
+                <div class="step">
+                    <div class="step-number text-glitch" data-text="01">01</div>
+                    <div class="step-icon"><i class="fas fa-hand-holding"></i></div>
+                    <h3>HOLD</h3>
+                    <p>Secure center pad between thumb and index finger.</p>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number text-glitch" data-text="02">02</div>
+                    <div class="step-icon"><i class="fas fa-hand-pointer"></i></div>
+                    <h3>FLICK</h3>
+                    <p>Apply torque to outer prongs to initiate rotation.</p>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number text-glitch" data-text="03">03</div>
+                    <div class="step-icon"><i class="fas fa-smile-beam"></i></div>
+                    <h3>ENJOY</h3>
+                    <p>Experience stress relief and sensory feedback.</p>
+                </div>
+             </div>
+        </section>
+
+        <!-- 7. Newsletter / Discount Section -->
+        <section id="newsletter" class="newsletter-section fade-in">
+            <div class="promo-banner-css" style="background-image: url('Promo.png'); background-size: cover; background-position: center; border: 2px solid var(--neon-pink); position: relative;">
+                <div class="promo-overlay" style="position: absolute; top:0; left:0; width:100%; height:100%; background: rgba(10,5,15,0.7); z-index: 1;"></div>
+                <div class="promo-content" style="position: relative; z-index: 2;">
+                    <h2 class="glitch-small neon-text-pink" data-text="TRANSMISSION INCOMING">TRANSMISSION INCOMING</h2>
+                    <p class="promo-text">Get <span>10% OFF</span> your first spinner install.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" placeholder="ENTER COMM-LINK (EMAIL)" required class="cyber-input neon-border">
+                        <button type="submit" class="cta-button">SUBSCRIBE</button>
+                    </form>
+                    <div class="form-message" id="newsletter-msg"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Contact Us Section -->
+        <section id="contact" class="contact-section fade-in">
+            <h2 class="section-title neon-text-cyan">SECURE COMS</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>ESTABLISH LINK</h3>
+                    <p>Transmit your queries directly to our mainframe.</p>
+                    <div class="contact-method">
+                        <i class="fas fa-envelope neon-icon"></i>
+                        <p>netrunner@fidgetty.corp</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="contact-form">
+                        <div class="input-group">
+                            <i class="fas fa-user input-icon"></i>
+                            <input type="text" placeholder="ALIAS" class="cyber-input" required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-at input-icon"></i>
+                            <input type="email" placeholder="NETWORK ID (EMAIL)" class="cyber-input" required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-terminal input-icon"></i>
+                            <textarea placeholder="ENCRYPTED MESSAGE" class="cyber-input" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button w-full">TRANSMIT</button>
+                        <div class="form-message" id="contact-msg"></div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="map-placeholder">
+                <div class="grid-overlay"></div>
+                <div class="map-content">
+                    <i class="fas fa-map-marker-alt map-icon"></i>
+                    <p>SECTOR 4 LOCATION DATA [ENCRYPTED]</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-logo">
+                <h2 class="neon-text-cyan">FIDGETTY</h2>
+                <p>Equipping edge-runners with premium kinetic tech.</p>
+            </div>
+            <div class="footer-links">
+                <h4>DATA LOGS</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Shipping Protocols</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2077 FIDGETTY Corp. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
